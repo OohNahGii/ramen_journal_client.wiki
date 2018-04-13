@@ -10,3 +10,4 @@
 * Hide arrows when not needed instead of display: none
 * Move arrows closer to top of page
 * Update header so the text is farther away from the logo
+* Handle entry urls with id + entry name
