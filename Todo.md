@@ -2,5 +2,8 @@
 * Left and right arrow to go to next entry (DONE)
 * Partial fill stars based on rating (DONE)
 * Multi-paragraph notes section (DONE)
-* Header and logo
-* General text and color styling
+* Header and logo (DONE)
+* General text and color styling (DONE)
+* List loading should be left to right instead of center
+* Clean-up and modularization
+* Keyboard support (ESC + left/right arrow)
