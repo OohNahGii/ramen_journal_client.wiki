@@ -7,3 +7,4 @@
 * List loading should be left to right instead of center
 * Clean-up and modularization
 * Keyboard support (ESC + left/right arrow)
+* Hide arrows when not needed instead of display: none
