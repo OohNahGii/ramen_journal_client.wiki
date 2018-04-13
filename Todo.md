@@ -8,3 +8,4 @@
 * Clean-up and modularization
 * Keyboard support (ESC + left/right arrow)
 * Hide arrows when not needed instead of display: none
+* Move arrows closer to top of page
