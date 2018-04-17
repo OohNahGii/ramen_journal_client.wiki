@@ -7,7 +7,7 @@
 * List loading should be left to right instead of center
 * Clean-up and modularization
 * Keyboard support (ESC + left/right arrow)
-* Hide arrows when not needed instead of display: none
-* Move arrows closer to top of page
-* Update header so the text is farther away from the logo
+* Hide arrows when not needed instead of display: none (DONE)
+* Move arrows closer to top of page (DONE)
+* Update header so the text is farther away from the logo (DONE)
 * Handle entry urls with id + entry name
