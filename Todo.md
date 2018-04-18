@@ -11,4 +11,4 @@
 * Move arrows closer to top of page (DONE)
 * Update header so the text is farther away from the logo (DONE)
 * Handle entry urls with id + entry name
-* Remove pagination params
+* Remove pagination params (DONE)
